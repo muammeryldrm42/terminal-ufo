@@ -1,0 +1,54 @@
+{
+  "name": "terminal-of-ufo",
+  "version": "1.0.0",
+  "description": "🛸 Terminal of UFO — Multi-capability AI Agent: Web Research, Crypto Analysis, AI Assistant & GitHub Automation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "agent": "ts-node src/index.ts",
+    "chat": "ts-node src/index.ts --mode chat",
+    "research": "ts-node src/index.ts --mode research",
+    "crypto": "ts-node src/index.ts --mode crypto",
+    "github": "ts-node src/index.ts --mode github"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.0.0-rc.12",
+    "cli-spinner": "^0.2.10",
+    "commander": "^11.0.0",
+    "dotenv": "^16.3.1",
+    "figlet": "^1.7.0",
+    "node-fetch": "^2.7.0",
+    "ora": "^5.4.1",
+    "readline-sync": "^1.4.10",
+    "table": "^6.8.1"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.31",
+    "@types/cli-spinner": "^0.2.3",
+    "@types/figlet": "^1.5.8",
+    "@types/node": "^20.0.0",
+    "@types/node-fetch": "^2.6.9",
+    "@types/readline-sync": "^1.4.8",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "ai-agent",
+    "crypto",
+    "web-research",
+    "github",
+    "typescript",
+    "terminal",
+    "ufo"
+  ],
+  "author": "Talons Protocol",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
